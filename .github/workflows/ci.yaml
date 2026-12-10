@@ -43,3 +43,5 @@ jobs:
       - name: Pull image and print
         run: |
           docker pull ${{ vars.DOCKERHUB_USERNAME }}/devops-approach:${{ github.sha }}
+      - name: Echo image digest
+        run: echo "Digest ${{ steps.build-push.outputs.digest }}"
