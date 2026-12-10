@@ -17,3 +17,9 @@ jobs:
 
       - name: Print name
         run: echo "My name is Tran"
+
+      - name: Print secret
+        run: echo ${{ secrets.TEST_SECRET }}
+
+      - name: Print variable
+        run: echo ${{ secrets.TEST_VAR }}
