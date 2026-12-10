@@ -44,4 +44,4 @@ jobs:
         run: |
           docker pull ${{ vars.DOCKERHUB_USERNAME }}/devops-approach:${{ github.sha }}
       - name: Echo image digest
-        run: echo "Digest ${{ steps.build-push.outputs.digest }}"
+        run: echo "Digest $(docker inspect --format='{{index .RepoDigests 0}}' ${{ vars.DOCKERHUB_USERNAME }}/devops-approach:${{ github.sha }})"
