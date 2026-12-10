@@ -22,4 +22,4 @@ jobs:
         run: echo ${{ secrets.TEST_SECRET }}
 
       - name: Print variable
-        run: echo ${{ variables.TEST_VAR }}
+        run: echo $TEST_VAR
